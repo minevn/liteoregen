@@ -1,0 +1,13 @@
+name: LiteOreGen
+version: '${version}'
+main: studio.minevn.liteoregen.LiteOreGen
+description: Plugin OreGen đỉnh cao
+api-version: 1.13
+depend: [ MineVNLib ]
+softdepend: [ PlaceholderAPI, Vault ]
+commands:
+  liteoregen:
+    aliases: [ oregen ]
+    permission: liteoregen.admin
+  chances:
+    permission: liteoregen.chances

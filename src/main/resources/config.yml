@@ -1,0 +1,28 @@
+database:
+  # Loại cơ sở dữ liệu
+  # Các engine hỗ trợ: h2, mysql, mariadb
+  # Mặc định là h2 (lưu vào 1 file)
+  engine: h2
+  h2:
+    file: oregen
+  mysql:
+    host: localhost
+    port: 3306
+    user: 'root'
+    password: '123'
+    database: oregen
+
+mode: # Phải bật ít nhất 1 chế độ
+  fenchWater: true # Hàng rào + nước
+  lavaWater: true # Lava + nước
+sound:
+  enabled: true
+  name: BLOCK_FIRE_EXTINGUISH
+  volume: 1
+  pitch: 1
+gui:
+  size: 27
+  title: '&8Tỉ lệ quặng'
+  block:
+    lore:
+      - "&bTỉ lệ: &e%chance%%"
